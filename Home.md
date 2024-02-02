@@ -1,4 +1,4 @@
-# Welcome op de CMRP wiki!
+# Welkom op de CMRP wiki!
 ## Intro
 
 Het ‘circulaire modelomgeving voor residentiële projecten’ [CMRP] -project onderzoekt de mogelijkheden om tijdens het ontwerpproces reeds gefundeerde circulaire keuzes te kunnen maken.
